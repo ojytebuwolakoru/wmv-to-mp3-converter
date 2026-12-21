@@ -1,0 +1,2 @@
+'use strict';
+document.addEventListener('DOMContentLoaded',()=>{const choices=Array.from(document.querySelectorAll('[name="wmv-quality"]'));const note=document.querySelector('[data-demo-status]');choices.forEach(input=>input.addEventListener('change',()=>{note.textContent=`${input.value} kbps chosen for this interface preview.`;}));document.querySelector('[data-demo-primary]').onclick=()=>{const choice=choices.find(item=>item.checked);note.textContent=`Your selection: WMV → MP3 at ${choice.value} kbps, stereo. This demo does not convert the recording.`;};});
