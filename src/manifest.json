@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "WMV to MP3 Converter Demo",
+  "version": "0.1.0",
+  "description": "An interactive interface demonstration. Audio is not processed. Get the working Audio Extractor from the Chrome Web Store.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WMV to MP3 Converter Demo"
+  }
+}
