@@ -2,9 +2,9 @@
 
 WMV to MP3 Converter extracts a listening track from a saved WMV video. Use the Audio Extractor Chrome extension to turn a presentation recording, training clip, or archived Windows video into an MP3 audio file.
 
-Download: https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github
+Download: [https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=wmv-to-mp3-converter&utm_content=text)
 
-[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)
+[![Alt text](https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png)](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=wmv-to-mp3-converter&utm_content=text)
 
 ## Keep the useful sound from a training video
 
@@ -34,4 +34,4 @@ For a recorded presentation, choose a segment that starts before the key sentenc
 
 For a presentation archive, confirm that the WMV fits the **128 MiB** input limit. The extension handles one video at a time on your device and works offline after installation. The MP3 output limit is **256 MiB**. Reduce the bitrate or export a shorter lesson section if necessary. Download completed audio before closing the workspace.
 
-**[Open Audio Extractor in the Chrome Web Store](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github)**
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=wmv-to-mp3-converter&utm_content=text)**
