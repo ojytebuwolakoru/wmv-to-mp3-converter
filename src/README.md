@@ -13,4 +13,4 @@ You can also open `popup.html` directly to inspect the layout. No build tools or
 
 The demo output setting is **MP3**. The bitrate controls are illustrative settings only.
 
-[Get the working Audio Extractor extension](https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk) for actual local audio extraction.
+**[Open Audio Extractor in the Chrome Web Store](https://extensions.color-mixer.click/06dd3b5818?utm_source=ojytebuwolakoru&utm_campaign=wmv-to-mp3-converter&utm_content=text)** for actual local audio extraction.
